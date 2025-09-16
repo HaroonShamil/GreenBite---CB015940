@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GreenBite • Workout Generator</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <header class="header">
+    <div class="topbar">
+      <a href="index.html" class="logo">
+        <img src="Images/logo.png" alt="GreenBite logo">
+      </a>
+
+      <input type="checkbox" id="menuToggle" class="menu-checkbox">
+      <label for="menuToggle" class="menu-icon">☰</label>
+      
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="calculator.html">Calculator</a>
+        <a class="active" href="workout.html">Workout</a>
+        <a href="mindfulness.html">Mindfulness</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Workout Generator</h1>
+    <p>Pick body part and equipment. Generate a simple 4-move plan and use the timer.</p>
+
+    <div class="panel">
+      <div class="row">
+        <div>
+          <label for="bodyPart">Body part</label>
+          <select id="bodyPart">
+            <option value="full">Full Body</option>
+            <option value="arms">Arms</option>
+            <option value="legs">Legs</option>
+            <option value="core">Core</option>
+          </select>
+        </div>
+        <div>
+          <label for="equipment">Equipment</label>
+          <select id="equipment">
+            <option value="none">None</option>
+            <option value="dumbbells">Dumbbells</option>
+            <option value="band">Resistance Band</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div><button id="genBtn">Generate plan</button></div>
+        <div></div>
+      </div>
+
+      <div id="plan" class="plan" aria-live="polite">Your plan will appear here.</div>
+
+      <div class="timer">
+        <label for="seconds">Timer per exercise (seconds)</label>
+        <input id="seconds" type="number" value="30" min="5" max="300" style="max-width:140px; margin:0 auto;">
+        <div style="display:flex; gap:10px; justify-content:center; margin-top:8px;">
+          <button id="startBtn">Start</button>
+          <button id="pauseBtn">Pause</button>
+          <button id="resetBtn">Restart</button>
+        </div>
+        <div id="status" class="timer-countdown">Ready</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="links">
+        <a href="index.html">• Home</a>
+        <a href="recipes.html">• Recipes</a>
+        <a href="calculator.html">• Calculator</a>
+      </div>
+
+      <div class="links">
+        <a href="workout.html">• Workout</a>
+        <a href="mindfulness.html">• Mindfulness</a>
+        <a href="contact.html">• Contact</a>
+      </div>
+
+      <form id="newsletter" class="simple">
+        <label for="email">Subscribe to our newsletter</label>
+        <input id="email" type="email" placeholder="you@example.com" required>
+        <button type="submit">Subscribe</button>
+        <p id="msg" style="margin-top:8px;"></p>
+      </form>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Green Bite. All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- Page JS -->
+  <script src="workout.js"></script>
+</body>
+</html>

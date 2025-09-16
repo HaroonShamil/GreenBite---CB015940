@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GreenBite • Mindfulness</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <header class="header">
+    <div class="topbar">
+      <a href="index.html" class="logo">
+        <img src="Images/logo.png" alt="GreenBite logo">
+      </a>
+
+      <input type="checkbox" id="menuToggle" class="menu-checkbox">
+      <label for="menuToggle" class="menu-icon">☰</label>
+      
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="workout.html">Workout</a>
+        <a class="active" href="mindfulness.html">Mindfulness</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Mindfulness</h1>
+    <p>Relax, breathe, and focus with these simple tools.</p>
+
+    <section class="panel" style="text-align:center;">
+      <h2>Guided Breathing</h2>
+      <div id="circle" class="circle" ></div>
+      <p id="breathText">Ready...</p>
+    </section>
+
+    <section class="panel" style="margin-top:20px;">
+      <h2>Meditation Timer</h2>
+      <label for="minutes">Minutes:</label>
+      <input id="minutes" type="number" value="5" min="1" max="60" style="max-width:80px;">
+      <button id="startTimer" style="margin-top: 5px;">Start</button>
+      <button id="stopTimer" style="margin-top: 5px;">Stop</button>
+      <h3 id="timerDisplay">00:00</h3>
+    </section>
+
+    <section class="panel" style="margin-top:20px;">
+      <h2>Ambient Sounds</h2>
+      <button id="playRain">Toggle Rain(on/off)</button>
+      <button id="playWaves" style="margin-top: 5px;">Toggle Waves(on/off)</button>
+      <audio id="rainSound" loop>
+        <source src="Sounds/rain drops.mp3" type="audio/mpeg">
+      </audio>
+      <audio id="waveSound" loop>
+        <source src="Sounds/ocean waves.mp3" type="audio/mpeg">
+      </audio>
+    </section>
+
+    <section class="panel" style="margin-top:20px;">
+      <h2>Session Tracker</h2>
+      <p>Completed sessions: <span id="sessions">0</span></p>
+      <button id="resetSessions">Reset Count</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="links">
+        <a href="index.html">• Home</a>
+        <a href="recipes.html">• Recipes</a>
+        <a href="calculator.html">• Calculator</a>
+      </div>
+
+      <div class="links">
+        <a href="workout.html">• Workout</a>
+        <a href="mindfulness.html">• Mindfulness</a>
+        <a href="contact.html">• Contact</a>
+      </div>
+
+      <form id="newsletter" class="simple">
+        <label for="email">Subscribe to our newsletter</label>
+        <input id="email" type="email" placeholder="you@example.com" required>
+        <button type="submit">Subscribe</button>
+        <p id="msg" style="margin-top:8px;"></p>
+      </form>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Green Bite. All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="mindfulness.js"></script>
+</body>
+</html>

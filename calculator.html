@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GreenBite • Calculator</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <header class="header">
+    <div class="topbar">
+      <a href="index.html" class="logo">
+        <img src="Images/logo.png" alt="GreenBite logo">
+      </a>
+
+      <input type="checkbox" id="menuToggle" class="menu-checkbox">
+      <label for="menuToggle" class="menu-icon">☰</label>
+      
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="recipes.html">Recipes</a>
+        <a class="active" href="calculator.html">Calculator</a>
+        <a href="workout.html">Workout</a>
+        <a href="mindfulness.html">Mindfulness</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Calorie & Nutrition Calculator</h1>
+    <p>Enter your details to estimate daily calories (TDEE) and simple macro targets.</p>
+
+    <form id="calcForm" class="panel"> 
+      <div class="row">
+        <div>
+          <label for="age">Age (years)</label>
+          <input type="number" id="age" min="10" max="120" required>
+        </div>
+        <div>
+          <label for="gender">Gender</label>
+          <select id="gender" required>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="height">Height (cm)</label>
+          <input type="number" id="height" min="80" max="250" required>
+        </div>
+        <div>
+          <label for="weight">Weight (kg)</label>
+          <input type="number" id="weight" min="20" max="300" step="0.1" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="activity">Activity level</label>
+          <select id="activity" required>
+            <option value="">Select</option>
+            <option value="1.2">Sedentary</option>
+            <option value="1.375">Lightly active</option>
+            <option value="1.55">Moderately active</option>
+            <option value="1.725">Very active</option>
+            <option value="1.9">Super active</option>
+          </select>
+        </div>
+        <div>
+          <p></p>
+          <button type="submit">Calculate</button> 
+        </div>
+      </div>
+      <p id="err" style="color:#b00020;"></p>
+    </form>
+
+    <div id="results" class="results" hidden>
+      <h3>Results</h3>
+      <p><strong>BMR:</strong> <span id="bmrOut">0</span> kcal/day</p>
+      <p><strong>TDEE:</strong> <span id="tdeeOut">0</span> kcal/day</p>
+      <div class="row-3">
+        <div><strong>Carbs (50%):</strong> <span id="carbG">0</span> g/day</div>
+        <div><strong>Protein (20%):</strong> <span id="protG">0</span> g/day</div>
+        <div><strong>Fat (30%):</strong> <span id="fatG">0</span> g/day</div>
+      </div>
+      <p style="padding-top: 8px;">Great job, small consistent steps matter!</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="links">
+        <a href="index.html">• Home</a>
+        <a href="recipes.html">• Recipes</a>
+        <a href="calculator.html">• Calculator</a>
+      </div>
+
+      <div class="links">
+        <a href="workout.html">• Workout</a>
+        <a href="mindfulness.html">• Mindfulness</a>
+        <a href="contact.html">• Contact</a>
+      </div>
+
+      <form id="newsletter" class="simple">
+        <label for="email">Subscribe to our newsletter</label>
+        <input id="email" type="email" placeholder="you@example.com" required>
+        <button type="submit">Subscribe</button>
+        <p id="msg" style="margin-top:8px;"></p>
+      </form>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Green Bite. All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="calculator.js"></script>
+</body>
+</html>

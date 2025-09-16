@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GreenBite • Home</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <header class="header">
+    <div class="topbar">
+      <a href="index.html" class="logo">
+        <img src="Images/logo.png" alt="GreenBite logo">
+      </a>
+
+      <input type="checkbox" id="menuToggle" class="menu-checkbox">
+      <label for="menuToggle" class="menu-icon">☰</label>
+
+      <nav class="nav">
+        <a class="active" href="index.html">Home</a>
+        <a href="recipes.html">Recipes</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="workout.html">Workout</a>
+        <a href="mindfulness.html">Mindfulness</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-label="Hero"> 
+      <img src="Images/poster.jpg" alt="Healthy food and lifestyle">
+      <div class="quote" id="homeQuote">Loading…</div>
+    </section>
+
+    <section class="card-row">
+      <div class="card">
+        <h3>Health tip of the day</h3>
+        <p id="tip">Loading…</p> 
+      </div>
+      <div class="card">
+        <h3>About GreenBite</h3>
+        <p>GreenBite is a simple website which will guide you for healthy meals, smart calories, and beginner friendly workouts.</p>
+      </div>
+      <div class="card">
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="recipes.html">Popular recipes</a></li>
+          <li><a href="calculator.html">Calorie calculator</a></li>
+          <li><a href="workout.html">Workout generator</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="links">
+        <a href="index.html">• Home</a>
+        <a href="recipes.html">• Recipes</a>
+        <a href="calculator.html">• Calculator</a>
+      </div>
+
+      <div class="links">
+        <a href="workout.html">• Workout</a>
+        <a href="mindfulness.html">• Mindfulness</a>
+        <a href="contact.html">• Contact</a>
+      </div>
+
+      <form id="newsletter" class="simple">
+        <label for="email">Subscribe to our newsletter</label>
+        <input id="email" type="email" placeholder="you@example.com" required>
+        <button type="submit">Subscribe</button>
+        <p id="msg" style="margin-top:8px;"></p>
+      </form>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Green Bite. All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="home.js"></script>
+</body>
+</html>
