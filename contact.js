@@ -2,9 +2,9 @@ var form = document.getElementById("contactForm");
 var status = document.getElementById("status");
 form.addEventListener("submit", function(e){
   e.preventDefault();
-  var name = document.getElementById("name").value.trim();
-  var email = document.getElementById("email").value.trim();
-  var msg = document.getElementById("msg").value.trim();
+  var name = document.getElementById("contactFormname").value.trim();
+  var email = document.getElementById("contactFormemail").value.trim();
+  var msg = document.getElementById("contactFormmsg").value.trim();
 
   if(name && email && msg){
     status.textContent = "Your message has been received.";
